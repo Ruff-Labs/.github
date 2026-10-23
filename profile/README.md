@@ -77,42 +77,10 @@ This project is a distributed embedded communication platform designed for real-
 
 ---
 
-## Team Members
-
-| Name | Role |
-|------|------|
-| Layla Serrano | Embedded Systems and Software |
-| Elif  | Software |
-| Team Member | Hardware |
-
----
-
 ## Documentation
 
 Additional documentation can be found in the individual repositories.
 
----
-
-## Demo
-
-Add:
-- screenshots
-- GIFs
-- videos
-- PCB renders
-- architecture diagrams
-
----
-
-## Project Status
-
-| Component | Status |
-|-----------|--------|
-| Firmware | In Development |
-| Dashboard | In Development |
-| Hardware | Prototype Phase |
-
----
 
 ## License
 
